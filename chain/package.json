@@ -1,0 +1,27 @@
+{
+  "name": "gcc-web3-trx",
+  "private": true,
+  "version": "0.1.0",
+  "description": "GCC 人类社区共识标准 — 波场本地测试与 DApp",
+  "scripts": {
+    "test": "hardhat test",
+    "compile": "tronbox compile",
+    "migrate:local": "tronbox migrate --network development --reset",
+    "migrate:shasta": "tronbox migrate --network shasta",
+    "deploy:local": "node scripts/deploy-tronweb.mjs development",
+    "deploy:shasta": "node scripts/deploy-tronweb.mjs shasta",
+    "portal": "npm run start --prefix apps/portal-api",
+    "dapp:dev": "npm run dev --prefix apps/dapp",
+    "dev": "concurrently \"npm run portal\" \"npm run dapp:dev\""
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-ethers": "^3.1.0",
+    "chai": "^4.5.0",
+    "concurrently": "^9.1.0",
+    "ethers": "^6.15.0",
+    "hardhat": "^2.26.3",
+    "solc": "^0.8.20",
+    "tronbox": "^4.1.0",
+    "tronweb": "^6.0.0"
+  }
+}

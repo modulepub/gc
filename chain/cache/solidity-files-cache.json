@@ -1,0 +1,353 @@
+{
+  "_format": "hh-sol-cache-2",
+  "files": {
+    "D:\\default\\blockchain-gcc\\chain\\contracts\\ERC1967Proxy.sol": {
+      "lastModificationDate": 1793080111994,
+      "contentHash": "72d56e5423471ca31ab553181ad74c74",
+      "sourceName": "contracts/ERC1967Proxy.sol",
+      "solcConfig": {
+        "version": "0.8.20",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 1
+          },
+          "viaIR": true,
+          "evmVersion": "paris",
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        "^0.8.20"
+      ],
+      "artifacts": [
+        "ERC1967Proxy",
+        "ExchangeProxy",
+        "LedgerProxy"
+      ]
+    },
+    "D:\\default\\blockchain-gcc\\chain\\contracts\\GCC.sol": {
+      "lastModificationDate": 1792975875265,
+      "contentHash": "ff3801649ee5041b7e8eeca87c5daff7",
+      "sourceName": "contracts/GCC.sol",
+      "solcConfig": {
+        "version": "0.8.20",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 1
+          },
+          "viaIR": true,
+          "evmVersion": "paris",
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        "^0.8.20"
+      ],
+      "artifacts": [
+        "GCC"
+      ]
+    },
+    "D:\\default\\blockchain-gcc\\chain\\contracts\\GCCExchange.sol": {
+      "lastModificationDate": 1793759942081,
+      "contentHash": "e83b686c6964f0802f47502da6004e61",
+      "sourceName": "contracts/GCCExchange.sol",
+      "solcConfig": {
+        "version": "0.8.20",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 1
+          },
+          "viaIR": true,
+          "evmVersion": "paris",
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          }
+        }
+      },
+      "imports": [
+        "./GCC.sol",
+        "./MockUSDT.sol"
+      ],
+      "versionPragmas": [
+        "^0.8.20"
+      ],
+      "artifacts": [
+        "GCCExchange"
+      ]
+    },
+    "D:\\default\\blockchain-gcc\\chain\\contracts\\MockUSDT.sol": {
+      "lastModificationDate": 1793318533785,
+      "contentHash": "1f2972cb757b3cb4df1bedf34639ca0a",
+      "sourceName": "contracts/MockUSDT.sol",
+      "solcConfig": {
+        "version": "0.8.20",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 1
+          },
+          "viaIR": true,
+          "evmVersion": "paris",
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        "^0.8.20"
+      ],
+      "artifacts": [
+        "IGccUsdtBuyer",
+        "MockUSDT"
+      ]
+    },
+    "D:\\default\\blockchain-gcc\\chain\\contracts\\mocks\\GCCExchangeV2Mock.sol": {
+      "lastModificationDate": 1793080541249,
+      "contentHash": "2c8adc5ae877aedb112bc5a6196d1ebb",
+      "sourceName": "contracts/mocks/GCCExchangeV2Mock.sol",
+      "solcConfig": {
+        "version": "0.8.20",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 1
+          },
+          "viaIR": true,
+          "evmVersion": "paris",
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          }
+        }
+      },
+      "imports": [
+        "../GCCExchange.sol"
+      ],
+      "versionPragmas": [
+        "^0.8.20"
+      ],
+      "artifacts": [
+        "GCCExchangeV2Mock"
+      ]
+    },
+    "D:\\default\\blockchain-gcc\\chain\\contracts\\GccDocument.sol": {
+      "lastModificationDate": 1793171949332,
+      "contentHash": "f386f804438cdd85c700cf1c0e51cf3e",
+      "sourceName": "contracts/GccDocument.sol",
+      "solcConfig": {
+        "version": "0.8.20",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 1
+          },
+          "viaIR": true,
+          "evmVersion": "paris",
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        "^0.8.20"
+      ],
+      "artifacts": [
+        "GccDocument",
+        "IVoteSource"
+      ]
+    },
+    "D:\\default\\blockchain-gcc\\chain\\contracts\\GccLedger.sol": {
+      "lastModificationDate": 1793153900730,
+      "contentHash": "d41b69e48d72c4628c2d73185c05656c",
+      "sourceName": "contracts/GccLedger.sol",
+      "solcConfig": {
+        "version": "0.8.20",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 1
+          },
+          "viaIR": true,
+          "evmVersion": "paris",
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        "^0.8.20"
+      ],
+      "artifacts": [
+        "GccLedger",
+        "IGccBalance",
+        "IGoldOracle",
+        "IVentureExchange"
+      ]
+    },
+    "D:\\default\\blockchain-gcc\\chain\\contracts\\GccProjectCatalog.sol": {
+      "lastModificationDate": 1793693956434,
+      "contentHash": "61b7403c789d593d2678885527c734dd",
+      "sourceName": "contracts/GccProjectCatalog.sol",
+      "solcConfig": {
+        "version": "0.8.20",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 1
+          },
+          "viaIR": true,
+          "evmVersion": "paris",
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        "^0.8.20"
+      ],
+      "artifacts": [
+        "GccProjectCatalog",
+        "IGccBalance",
+        "IGccExchangePositions"
+      ]
+    },
+    "D:\\default\\blockchain-gcc\\chain\\contracts\\ProxyAdmin.sol": {
+      "lastModificationDate": 1793080112007,
+      "contentHash": "d468481c34f756dfb1a18d7d4474afda",
+      "sourceName": "contracts/ProxyAdmin.sol",
+      "solcConfig": {
+        "version": "0.8.20",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 1
+          },
+          "viaIR": true,
+          "evmVersion": "paris",
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        "^0.8.20"
+      ],
+      "artifacts": [
+        "IERC1967Proxy",
+        "ProxyAdmin"
+      ]
+    }
+  }
+}

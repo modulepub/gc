@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/config.ts","./src/main.tsx","./src/vite-env.d.ts","./src/components/articlefeed.tsx","./src/components/guarantorconsole.tsx","./src/components/holderconsole.tsx","./src/components/proxyconsole.tsx","./src/portal/api.ts","./src/tron/contracts.ts","./src/tron/types.ts","./src/tron/usetronweb.ts"],"version":"5.9.3"}

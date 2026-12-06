@@ -1,0 +1,103 @@
+// 路演暗色酷感主题：深空墨黑 + 电青 / 冷金
+
+$pitch-void: #05070b;
+$pitch-surface: #0c1118;
+$pitch-elevated: #121821;
+$pitch-ink: #e8eef6;
+$pitch-muted: #8b9bb0;
+$pitch-faint: #5c6b7e;
+$pitch-cyan: #2ee6c5;
+$pitch-cyan-dim: #14b8a6;
+$pitch-cyan-glow: rgba(46, 230, 197, 0.22);
+$pitch-gold: #d4b56a;
+$pitch-line: rgba(232, 238, 246, 0.08);
+$pitch-line-strong: rgba(46, 230, 197, 0.28);
+
+@mixin pitch-card {
+  border-radius: 18px;
+  background: linear-gradient(165deg, rgba(18, 24, 33, 0.96) 0%, rgba(10, 14, 20, 0.92) 100%);
+  border: 1px solid $pitch-line;
+  box-shadow:
+    0 0 0 1px rgba(46, 230, 197, 0.03) inset,
+    0 18px 40px rgba(0, 0, 0, 0.35);
+  backdrop-filter: blur(12px);
+}
+
+@mixin pitch-brand-font {
+  font-family: 'Syne', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  font-optical-sizing: auto;
+}
+
+@mixin pitch-body-font {
+  font-family: 'Manrope', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+}
+
+@mixin pitch-num-font {
+  font-family: 'Manrope', 'DIN Alternate', 'Helvetica Neue', sans-serif;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.03em;
+}
+
+@mixin pitch-glass {
+  background: rgba(12, 17, 24, 0.72);
+  border: 1px solid $pitch-line;
+  backdrop-filter: blur(20px);
+  box-shadow: 0 16px 48px rgba(0, 0, 0, 0.4);
+}
+
+// uni-input 默认 height:1.4em 且 overflow:hidden；再叠 border-box 垂直 padding 会把可输入区压成 0
+@mixin pitch-uni-input {
+  height: 44px;
+  min-height: 44px;
+  line-height: 22px;
+  padding-top: 0;
+  padding-bottom: 0;
+  box-sizing: border-box;
+}
+
+// 子页面（PitchSubHeader 路由）统一壳：移动端全宽，桌面端居中限宽
+@mixin pitch-sub-page-shell {
+  @include pitch-body-font;
+  min-height: 100vh;
+  padding: calc(env(safe-area-inset-top) + 8px) 16px calc(env(safe-area-inset-bottom) + 28px);
+  box-sizing: border-box;
+  background: $pitch-void;
+  color: $pitch-ink;
+}
+
+@mixin pitch-sub-inner($max: 560px) {
+  width: 100%;
+  max-width: $max;
+  margin: 0 auto;
+  box-sizing: border-box;
+  position: relative;
+  z-index: 1;
+}
+
+@mixin pitch-form-card {
+  @include pitch-card;
+  padding: 18px 16px 20px;
+}
+
+@mixin pitch-form-field-input {
+  @include pitch-uni-input;
+  width: 100%;
+  box-sizing: border-box;
+  border-radius: 12px;
+  background: rgba(5, 7, 11, 0.55);
+  border: 1px solid $pitch-line;
+  color: $pitch-ink;
+  font-size: 15px;
+  padding-left: 14px;
+  padding-right: 14px;
+}
+
+@mixin pitch-form-submit-btn {
+  min-height: 46px;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, rgba(46, 230, 197, 0.22) 0%, rgba(20, 184, 166, 0.35) 100%);
+  border: 1px solid rgba(46, 230, 197, 0.45);
+}

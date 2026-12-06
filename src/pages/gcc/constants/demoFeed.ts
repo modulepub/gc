@@ -1,0 +1,53 @@
+import type { CommunityFeedItem } from '../components/GccCommunityFeed.vue'
+
+/** 演示用人类决议列表（接 API 后替换） */
+export const GCC_DEMO_FEED_ITEMS: CommunityFeedItem[] = [
+  {
+    id: 'demo-co',
+    channel: 'company',
+    name: '季度运营说明',
+    typeLabel: '社区倡议',
+    typeCode: 1001,
+    bodyHash: '0xaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa',
+    authorLabel: '示例服务公司',
+    summary: '自定义类型；须 KYC，类型/名称/文案 hash 必填。',
+    createdAt: '—',
+    chainStatus: 'local',
+  },
+  {
+    id: 'demo-co2',
+    channel: 'company',
+    name: '股本池进展通报',
+    typeLabel: '社区倡议',
+    typeCode: 1001,
+    bodyHash: '0xcccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc',
+    authorLabel: '示例服务公司',
+    summary: '同类型第二条，用于类型数量排行演示。',
+    createdAt: '—',
+    chainStatus: 'local',
+  },
+  {
+    id: 'demo-vote',
+    channel: 'user',
+    name: '关于截留比例调整的决议',
+    typeLabel: '治理议题',
+    typeCode: 1003,
+    bodyHash: '0xbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb',
+    authorLabel: '用户 · KYC 已通过',
+    summary: '截留比例写在公开档案。本期合约不按自定义议题改链上状态，也不更换服务公司地址。',
+    createdAt: '—',
+    chainStatus: 'voted',
+  },
+  {
+    id: 'demo-custom',
+    channel: 'user',
+    name: '开源组件共建倡议',
+    typeLabel: '行业观察',
+    typeCode: 1002,
+    bodyHash: '0xdddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd',
+    authorLabel: '社区成员',
+    summary: '担保可在工作台隐藏整个自定义类型。',
+    createdAt: '—',
+    chainStatus: 'local',
+  },
+]

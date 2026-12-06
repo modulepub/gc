@@ -1,0 +1,9 @@
+node_modules/
+build/
+dist/
+artifacts/build-info/
+deployments/
+apps/dapp/.env.local
+apps/portal-api/data/
+*.log
+.env
